@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+env/
+
+# Django
+db.sqlite3
+*.log
+media/
+
+# Environment variables
+.env
+
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
+
+# Migrations (opcional, se suelen versionar en producción)
+# */migrations/*.py
+# !*/migrations/__init__.py
+
+# Windows
+Thumbs.db
